@@ -1,0 +1,5 @@
+{
+  "name": "Word Counter UA",
+  "description": "A simple and stylish web application to count words and characters from text or files. Features include paste, copy, clear, file upload, and a light/dark mode toggle. The user interface is in Ukrainian.",
+  "requestFramePermissions": []
+}
